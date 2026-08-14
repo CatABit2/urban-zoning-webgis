@@ -1,0 +1,17 @@
+.env
+.env.local
+*.key
+*.pem
+
+# Data mentah/offline berukuran besar — regenerate lewat tools/extract-offline-osm.ps1
+# atau unduh terpisah (lihat README), jangan ikut di-commit.
+data/basemap/*.pmtiles
+data/osm_banjarmasin/*.geojson
+data/osm_banjarmasin/*.pbf
+ 
+# Cache hasil request API (Overpass/Nominatim/Gemini) — regenerate otomatis saat runtime.
+storage/cache/*.json
+.vscode/
+.idea/
+
+logs/
